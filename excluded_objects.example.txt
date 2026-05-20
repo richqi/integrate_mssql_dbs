@@ -1,0 +1,8 @@
+﻿# Example excluded objects
+# Add object names that should not be migrated
+# One name per line
+
+temp_staging_table
+legacy_view
+deprecated_function
+test_procedure
